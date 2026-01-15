@@ -1,0 +1,35 @@
+[dotenv@17.0.0] injecting env (1) from .env – 🔐 encrypt with dotenvx: https://dotenvx.com
+(node:4232) [MONGODB DRIVER] Warning: useNewUrlParser is a deprecated option: useNewUrlParser has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4232) [MONGODB DRIVER] Warning: useUnifiedTopology is a deprecated option: useUnifiedTopology has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+Backend running on port 5000
+📦 Using DB: three-tier-db
+MongoDB connected
+Dockerfile
+node_modules
+nohup.out
+package-lock.json
+package.json
+server.js
+server.log
+[dotenv@17.0.0] injecting env (1) from .env – 🔐 encrypt with dotenvx: https://dotenvx.com
+(node:4887) [MONGODB DRIVER] Warning: useNewUrlParser is a deprecated option: useNewUrlParser has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4887) [MONGODB DRIVER] Warning: useUnifiedTopology is a deprecated option: useUnifiedTopology has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+Backend running on port 5000
+📦 Using DB: three-tier-db
+MongoDB connected
+[dotenv@17.0.0] injecting env (1) from .env – 🔐 encrypt with dotenvx: https://dotenvx.com
+(node:6757) [MONGODB DRIVER] Warning: useNewUrlParser is a deprecated option: useNewUrlParser has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:6757) [MONGODB DRIVER] Warning: useUnifiedTopology is a deprecated option: useUnifiedTopology has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+Backend running on port 5000
+📦 Using DB: three-tier-db
+MongoDB connected
+[dotenv@17.0.0] injecting env (1) from .env – 🔐 encrypt with dotenvx: https://dotenvx.com
+(node:2242) [MONGODB DRIVER] Warning: useNewUrlParser is a deprecated option: useNewUrlParser has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2242) [MONGODB DRIVER] Warning: useUnifiedTopology is a deprecated option: useUnifiedTopology has no effect since Node.js Driver version 4.0.0 and will be removed in the next major version
+Backend running on port 5000
+📦 Using DB: three-tier-db
+MongoDB connected

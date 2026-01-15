@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  # --- Backend (Cloud Connected) ---
+  backend:
+    build: ./backend
+    container_name: backend_prod
+    restart: always
+    env_file:
+      - ./backend/.env  # Ye line aapki Atlas string ko backend mein load karegi
+    ports:
+      - "5000:5000"
+    networks:
+      - mern-stack
+
+  # --- Frontend (Production Nginx) ---
+  frontend:
+    build: ./frontend
+    container_name: frontend_prod
+    restart: always
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    networks:
+      - mern-stack
+
+networks:
+  mern-stack:
+    driver: bridge
